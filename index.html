@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrick Hackett — www.phack.work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="masthead-brand">
+        <span class="catalog-id">www.phack.work</span>
+        <button type="button" class="night-toggle" id="nightToggle" aria-pressed="false" aria-label="Toggle starry night mode">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646Z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="masthead-tools">
+        <button type="button" class="email-pill" id="emailTop">
+          <span class="email-text" data-email>patrickhackett@pm.me</span>
+          <span class="stamp" aria-hidden="true">COPIED</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-title-wrap">
+        <h1 class="hero-name" id="heroName">
+          <span class="name-line">Patrick</span>
+          <span class="name-line italic">Hackett</span>
+        </h1>
+      </div>
+      <div class="hero-colophon">
+        <div class="hero-about" aria-label="About Patrick Hackett">
+          <p class="about-lead"><b>is a</b></p>
+          <div class="about-role-stage" id="aboutRoleStage">
+            <ul class="about-roles" id="aboutRoles">
+              <li>programmer</li>
+              <li>founder</li>
+              <li>project lead</li>
+              <li>engineering manager</li>
+              <li>UXE</li>
+              <li>digital artist</li>
+              <li>SWE</li>
+              <li>creative technologist</li>
+            </ul>
+          </div>
+          <p class="about-cta-line">
+            <span class="about-talk-text">who would <em>love</em> to talk to you</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="catalog-main">
+    <section class="index-controls" aria-label="Selected works index">
+      <div class="index-heading">
+        <span class="mono-label">EXHIBITION INDEX</span>
+      </div>
+    </section>
+
+    <section class="plate-index" id="plateIndex" aria-label="Selected works"></section>
+
+    <section class="monograph-footer">
+      <div class="footer-rule"></div>
+      <div class="footer-grid">
+        <div>
+          <p class="mono-label">A quiet museum catalog of digital fun.</p>
+        </div>
+        <div class="footer-contact">
+          <button type="button" class="footer-email" id="emailBottom">
+            <span data-email>patrickhackett@pm.me</span>
+            <span class="stamp stamp-lg" aria-hidden="true">COPIED</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Monograph Case-Study Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true">
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-header">
+        <span class="mono-label" id="drawerCode">FIG. 01</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close case study">Close ✕</button>
+      </div>
+      <div class="drawer-media" id="drawerMedia"></div>
+      <div class="drawer-body">
+        <p class="drawer-studio" id="drawerStudio"></p>
+        <h2 class="drawer-title" id="drawerTitle"></h2>
+        <div class="drawer-specs" id="drawerSpecs"></div>
+        <p class="drawer-summary" id="drawerSummary"></p>
+        <p class="drawer-details" id="drawerDetails"></p>
+        <div class="drawer-highlights" id="drawerHighlightsWrap">
+          <span class="mono-label">EXHIBITION NOTES</span>
+          <ul id="drawerList"></ul>
+        </div>
+        <div class="drawer-action" id="drawerAction"></div>
+        <div class="drawer-nav">
+          <button type="button" class="nav-btn" id="drawerPrev">← Previous Plate</button>
+          <button type="button" class="nav-btn" id="drawerNext">Next Plate →</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="site_data.js"></script>
+  <script src="crypto_gate.js"></script>
+  <script src="work/maui/gate.js"></script>
+  <script src="work/valve/gate.js"></script>
+  <script src="work/google/gate.js"></script>
+  <script src="work/meta/gate.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

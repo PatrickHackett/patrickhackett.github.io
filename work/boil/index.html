@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOIL — www.phack.work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="boil.css">
+</head>
+
+<body>
+  <header class="ms-header">
+    <a class="ms-back" href="../../index.html">← www.phack.work</a>
+    <button type="button" class="ms-email-pill" id="emailTop">
+      <span data-email>patrickhackett@pm.me</span>
+      <span class="stamp" aria-hidden="true">COPIED</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Section 1: Product Hero -->
+    <section class="hero-section">
+      <div class="hero-photo">
+        <img src="../../assets/boil_product_03.png" alt="BOIL hardware fidget gadget"
+          data-lightbox-src="../../assets/boil_product_03.png">
+      </div>
+      <div class="hero-copy">
+        <h1>BOIL (2025)</h1>
+        <div class="hero-desc">
+          <p>Premium fidget gadget with a fully realized clicker-style video game built in.</p>
+          <p>USB 3.0 charging, 5 hours of battery, estimated 50 million clicks.</p>
+          <p class="hero-tagline"><em>Boil the oceans, drop by drop, click by click.</em></p>
+        </div>
+        <p class="hero-price">$999.00</p>
+        <a class="sold-out-btn" href="mailto:patrickhackett@pm.me">SOLD OUT</a>
+
+        <div class="accordion" id="shippingAcc">
+          <button type="button" class="accordion-trigger" id="shippingBtn" aria-expanded="false"
+            aria-controls="shippingPanel">
+            <span class="accordion-title">SHIPPING &amp; RETURNS</span>
+            <span class="accordion-icon" aria-hidden="true">
+              <span class="plus-h"></span>
+              <span class="plus-v"></span>
+            </span>
+          </button>
+          <div class="accordion-panel" id="shippingPanel" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>Free shipping.</p>
+              <p>All orders shipped from SF. Regular orders usually ship within 1 business day after assembly.</p>
+              <p>Made in small batches with no refunds, but replacements offered.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Burning Ocean Banner -->
+    <section class="ocean-banner">
+      <img class="ocean-bg" src="game/assets/img_game_bg_4.png" alt="" aria-hidden="true">
+      <div class="ocean-inner">
+        <h2 class="ocean-headline">There are approximately<br><strong
+            class="ocean-number">26,450,250,000,000,000,000,000,000</strong><br>drops of water in the ocean.</h2>
+
+        <div class="button-video-wrap" id="boilVideoSlot">
+          <video autoplay loop muted playsinline preload="auto">
+            <source src="../../assets/video/boil.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <h2 class="ocean-sub">Each button press boils a drop of water.</h2>
+        <h2 class="ocean-cta"><strong><em>You will boil them all.</em></strong></h2>
+      </div>
+      <svg class="wave-bottom" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,50 C250,-14 250,-14 500,50 S750,114 1000,50 L1000,100 L0,100 Z" fill="#eae6e1"></path>
+      </svg>
+    </section>
+
+    <!-- Section 3: Light Cream Gameplay Mechanics Grid -->
+    <section class="mechanics-section">
+      <div class="mechanics-inner">
+        <div class="screen-row">
+          <button type="button" class="screen-card" data-lightbox-src="../../assets/boil_14.png"><img
+              src="../../assets/boil_14.png" alt="BOIL screen progression 1" loading="lazy"></button>
+          <button type="button" class="screen-card" data-lightbox-src="../../assets/boil_16.png"><img
+              src="../../assets/boil_16.png" alt="BOIL screen progression 2" loading="lazy"></button>
+          <button type="button" class="screen-card" data-lightbox-src="../../assets/boil_17.png"><img
+              src="../../assets/boil_17.png" alt="BOIL screen progression 3" loading="lazy"></button>
+        </div>
+        <p class="mechanics-caption mechanics-caption-first"><strong>Press the button</strong> to generate steam and
+          harness it to boil faster.</p>
+
+        <div class="screen-row">
+          <button type="button" class="screen-card" data-lightbox-src="../../assets/boil_20.png"><img
+              src="../../assets/boil_20.png" alt="BOIL upgrades screen 1" loading="lazy"></button>
+          <button type="button" class="screen-card" data-lightbox-src="../../assets/boil_21.png"><img
+              src="../../assets/boil_21.png" alt="BOIL upgrades screen 2" loading="lazy"></button>
+          <button type="button" class="screen-card" data-lightbox-src="../../assets/boil_19.png"><img
+              src="../../assets/boil_19.png" alt="BOIL upgrades screen 3" loading="lazy"></button>
+        </div>
+        <p class="mechanics-caption">
+          Eat burgers, drive cars, run GPUs to boil more drops per press!<br>
+          Create methane leaks, build highways and cement plants to create constant boils!<br>
+          Farm cows and fly airplanes to generate boil multipliers!
+        </p>
+        <p class="mechanics-caption mechanics-caption-bold"><strong>Keep building and <em>keep boiling</em>!</strong>
+        </p>
+      </div>
+      <svg class="wave-bottom" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,50 C250,-14 250,-14 500,50 S750,114 1000,50 L1000,100 L0,100 Z" fill="#121212"></path>
+      </svg>
+    </section>
+
+    <!-- Section 4: Hardware Specification -->
+    <section class="spec-section">
+      <div class="spec-photo">
+        <img src="../../assets/boil_product_02.png" alt="BOIL gadget close-up" loading="lazy"
+          data-lightbox-src="../../assets/boil_product_02.png">
+      </div>
+      <h3 class="spec-label">Specification</h3>
+      <ul class="spec-list">
+        <li>ESP32 microcontroller</li>
+        <li>2” 320x240 capacitive LCD touch screen</li>
+        <li>Lithium battery with USB-C charging</li>
+        <li>5 hour battery on full charge</li>
+        <li>Blue switch main button with audible click</li>
+        <li>Button rated for 50 million clicks</li>
+      </ul>
+    </section>
+
+    <!-- Section 5: Endgame Ending Artwork -->
+    <section class="ending-section">
+      <div class="ending-frame">
+        <img src="../../assets/boil_level_5.png" alt="Congratulations! You boiled the ocean." loading="lazy"
+          data-lightbox-src="../../assets/boil_level_5.png">
+        <canvas class="film-grain-canvas" id="endingGrain" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <!-- Section 6: Playable BOIL Device -->
+    <section class="playable-section" id="play" aria-label="Playable BOIL Device">
+      <div class="playable-header">
+        <h2 class="playable-title">Play BOIL</h2>
+        <p class="playable-cue">Click the yellow button to boil &middot; Tap screen for upgrades</p>
+      </div>
+
+      <div class="boil-stage" id="boilStage" tabindex="0" role="region"
+        aria-label="Interactive BOIL handheld device. Press the yellow button or Space to boil, and click or tap the 320 by 240 screen to browse upgrades.">
+        <div class="boil-ambient-glow" aria-hidden="true"></div>
+        <div class="boil-device" id="boilDevice">
+          <!-- Hardware enclosure replicating the physical 3D-printed BOIL gadget -->
+          <svg class="boil-chassis" viewBox="0 0 564 732" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="boilCaseGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2c2c30" />
+                <stop offset="42%" stop-color="#1c1c1f" />
+                <stop offset="100%" stop-color="#111114" />
+              </linearGradient>
+              <linearGradient id="boilCaseLowerGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#26262a" />
+                <stop offset="50%" stop-color="#18181b" />
+                <stop offset="100%" stop-color="#0f0f12" />
+              </linearGradient>
+              <linearGradient id="boilCaseRim" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.16)" />
+                <stop offset="50%" stop-color="rgba(255,255,255,0.04)" />
+                <stop offset="100%" stop-color="rgba(0,0,0,0.52)" />
+              </linearGradient>
+              <linearGradient id="boilPipeGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#6b6d72" />
+                <stop offset="28%" stop-color="#c9cbcf" />
+                <stop offset="56%" stop-color="#9fa2a8" />
+                <stop offset="86%" stop-color="#686a70" />
+                <stop offset="100%" stop-color="#4b4d52" />
+              </linearGradient>
+              <linearGradient id="boilThreadShadow" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#2e3034" />
+                <stop offset="30%" stop-color="#6e7076" />
+                <stop offset="65%" stop-color="#4e5056" />
+                <stop offset="100%" stop-color="#232528" />
+              </linearGradient>
+              <linearGradient id="boilNutCenter" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3a3a40" />
+                <stop offset="18%" stop-color="#26262b" />
+                <stop offset="82%" stop-color="#18181c" />
+                <stop offset="100%" stop-color="#0d0d10" />
+              </linearGradient>
+              <linearGradient id="boilNutLeft" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#1a1a1e" />
+                <stop offset="100%" stop-color="#2e2e34" />
+              </linearGradient>
+              <linearGradient id="boilNutRight" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#1b1b1f" />
+                <stop offset="100%" stop-color="#101013" />
+              </linearGradient>
+              <linearGradient id="boilPlaqueGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f2b838" />
+                <stop offset="55%" stop-color="#e39d1c" />
+                <stop offset="100%" stop-color="#c9820d" />
+              </linearGradient>
+              <linearGradient id="boilBoltTop" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+                <stop offset="0%" stop-color="#d2d3d6" />
+                <stop offset="55%" stop-color="#a8aaae" />
+                <stop offset="100%" stop-color="#7c7e84" />
+              </linearGradient>
+              <linearGradient id="boilCollarGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#696b70" />
+                <stop offset="45%" stop-color="#b4b6ba" />
+                <stop offset="100%" stop-color="#606268" />
+              </linearGradient>
+              <pattern id="boilPrintLines" width="7" height="7" patternUnits="userSpaceOnUse"
+                patternTransform="rotate(42)">
+                <line x1="0" y1="0" x2="0" y2="7" stroke="rgba(255,255,255,0.028)" stroke-width="1" />
+                <line x1="3.5" y1="0" x2="3.5" y2="7" stroke="rgba(0,0,0,0.16)" stroke-width="1" />
+              </pattern>
+              <filter id="boilSoftShadow" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.6" flood-color="#000000" flood-opacity="0.72" />
+              </filter>
+              <filter id="boilPlaqueShadow" x="-10%" y="-15%" width="120%" height="145%">
+                <feDropShadow dx="0" dy="2.5" stdDeviation="1.8" flood-color="#000000" flood-opacity="0.75" />
+              </filter>
+              <clipPath id="boilLouversClip">
+                <rect x="248" y="618" width="204" height="82" rx="18" />
+              </clipPath>
+              <!-- Reusable flat-top/pointed-side hex bolt matching boil_05_05.png & boil_14.png -->
+              <g id="boilHexBolt" filter="url(#boilSoftShadow)">
+                <polygon points="-12,-21 12,-21 24,0 12,21 -12,21 -24,0" fill="#5e6066" transform="translate(0,2.2)" />
+                <polygon points="-12,-21 12,-21 24,0 12,21 -12,21 -24,0" fill="url(#boilBoltTop)"
+                  stroke="rgba(255,255,255,0.28)" stroke-width="1" />
+                <polygon points="-9.8,-17 9.8,-17 19.5,0 9.8,17 -9.8,17 -19.5,0" fill="none"
+                  stroke="rgba(255,255,255,0.14)" stroke-width="0.9" />
+              </g>
+            </defs>
+
+            <!-- Small grey left-side switch tab on upper screen housing -->
+            <rect x="132" y="118" width="26" height="52" rx="9" fill="url(#boilCollarGrad)" stroke="rgba(0,0,0,0.55)"
+              stroke-width="1" />
+
+            <!-- Small grey right-side power/toggle nub on lower button housing -->
+            <rect x="466" y="546" width="34" height="22" rx="5" fill="url(#boilCollarGrad)" stroke="rgba(0,0,0,0.6)"
+              stroke-width="1" />
+
+            <!-- Left Industrial Steam Pipe Assembly -->
+            <g id="boilPipeAssembly">
+              <!-- Threaded silver-grey pipe shaft connecting upper and lower elbows -->
+              <rect x="40" y="300" width="90" height="202" rx="4" fill="url(#boilPipeGrad)" />
+              <!-- Crisp 3D helical pipe thread grooves -->
+              <g>
+                <path d="M40 310 L130 304 L130 311 L40 317 Z" fill="url(#boilThreadShadow)" />
+                <path d="M40 326 L130 320 L130 327 L40 333 Z" fill="url(#boilThreadShadow)" />
+                <path d="M40 404 L130 398 L130 405 L40 411 Z" fill="url(#boilThreadShadow)" />
+                <path d="M40 420 L130 414 L130 421 L40 427 Z" fill="url(#boilThreadShadow)" />
+                <path d="M40 436 L130 430 L130 437 L40 443 Z" fill="url(#boilThreadShadow)" />
+                <path d="M40 452 L130 446 L130 453 L40 459 Z" fill="url(#boilThreadShadow)" />
+                <path d="M40 468 L130 462 L130 469 L40 475 Z" fill="url(#boilThreadShadow)" />
+                <path d="M40 484 L130 478 L130 485 L40 491 Z" fill="url(#boilThreadShadow)" />
+              </g>
+              <!-- Contact shadow beneath upper elbow and hex nut -->
+              <rect x="40" y="302" width="90" height="8" fill="rgba(0,0,0,0.45)" />
+              <rect x="40" y="394" width="90" height="10" fill="rgba(0,0,0,0.5)" />
+
+              <!-- Upper Pipe Elbow Block with debossed 26 / *10^24 marking -->
+              <path d="M 48 198 L 158 198 L 158 304 L 22 304 L 22 224 Q 22 198 48 198 Z" fill="url(#boilCaseGrad)"
+                stroke="url(#boilCaseRim)" stroke-width="1.3" />
+              <path d="M 48 198 L 158 198 L 158 304 L 22 304 L 22 224 Q 22 198 48 198 Z" fill="url(#boilPrintLines)" />
+              <!-- 4 recessed square fasteners on upper elbow -->
+              <g fill="#0c0c0e" stroke="rgba(255,255,255,0.06)" stroke-width="0.8">
+                <rect x="36" y="256" width="11" height="11" rx="1.5" />
+                <rect x="122" y="256" width="11" height="11" rx="1.5" />
+                <rect x="36" y="280" width="11" height="11" rx="1.5" />
+                <rect x="122" y="280" width="11" height="11" rx="1.5" />
+              </g>
+              <!-- Debossed 26 / *10^24 ocean-drop constant -->
+              <g fill="#08080a" stroke="rgba(255,255,255,0.11)" stroke-width="0.45"
+                font-family="'JetBrains Mono', monospace" font-weight="700" text-anchor="end">
+                <text x="137" y="222" font-size="14" letter-spacing="1.2">26</text>
+                <text x="137" y="241" font-size="13.5" letter-spacing="0.8">*10^24</text>
+              </g>
+
+              <!-- Chunky Matte-Black 3-Facet Hex Nut -->
+              <g filter="url(#boilSoftShadow)">
+                <rect x="20" y="336" width="130" height="58" rx="6" fill="url(#boilNutCenter)"
+                  stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+                <path d="M20 342 Q20 336 26 336 L49 336 L49 394 L26 394 Q20 394 20 388 Z" fill="url(#boilNutLeft)" />
+                <path d="M121 336 L144 336 Q150 336 150 342 L150 388 Q150 394 144 394 L121 394 Z"
+                  fill="url(#boilNutRight)" />
+                <line x1="49" y1="337" x2="49" y2="393" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                <line x1="121" y1="337" x2="121" y2="393" stroke="rgba(0,0,0,0.65)" stroke-width="1.2" />
+                <rect x="20" y="336" width="130" height="58" rx="6" fill="url(#boilPrintLines)" />
+              </g>
+
+              <!-- Lower Pipe Elbow & Horizontal Connector Arm -->
+              <path d="M 22 496 L 236 496 L 236 620 L 48 620 Q 22 620 22 594 Z" fill="url(#boilCaseLowerGrad)"
+                stroke="url(#boilCaseRim)" stroke-width="1.3" />
+              <path d="M 22 496 L 236 496 L 236 620 L 48 620 Q 22 620 22 594 Z" fill="url(#boilPrintLines)" />
+              <!-- 4 recessed square fasteners on lower elbow -->
+              <g fill="#0b0b0d" stroke="rgba(255,255,255,0.06)" stroke-width="0.8">
+                <rect x="36" y="510" width="11" height="11" rx="1.5" />
+                <rect x="122" y="510" width="11" height="11" rx="1.5" />
+                <rect x="36" y="534" width="11" height="11" rx="1.5" />
+                <rect x="122" y="534" width="11" height="11" rx="1.5" />
+              </g>
+              <!-- Signature recessed horizontal twin-channel detail along lower connector arm -->
+              <g fill="#0a0a0c">
+                <rect x="28" y="566" width="194" height="5" rx="2.5" />
+                <rect x="28" y="592" width="194" height="5" rx="2.5" />
+                <rect x="44" y="562" width="24" height="13" rx="3" />
+                <rect x="44" y="588" width="24" height="13" rx="3" />
+                <rect x="82" y="562" width="24" height="13" rx="3" />
+                <rect x="82" y="588" width="24" height="13" rx="3" />
+                <rect x="122" y="562" width="24" height="13" rx="3" />
+                <rect x="122" y="588" width="24" height="13" rx="3" />
+                <rect x="162" y="562" width="24" height="13" rx="3" />
+                <rect x="162" y="588" width="24" height="13" rx="3" />
+              </g>
+            </g>
+
+            <!-- Grey collar neck connecting screen housing to big button -->
+            <rect x="278" y="362" width="144" height="28" rx="10" fill="url(#boilCollarGrad)" stroke="rgba(0,0,0,0.5)"
+              stroke-width="1" />
+
+            <!-- Lower Button Housing Base with 45-deg Diagonal Grip Louvers -->
+            <g id="boilLowerHousing">
+              <rect x="228" y="430" width="244" height="284" rx="34" fill="url(#boilCaseLowerGrad)"
+                stroke="url(#boilCaseRim)" stroke-width="1.5" />
+              <rect x="228" y="430" width="244" height="284" rx="34" fill="url(#boilPrintLines)" />
+              <!-- Recessed chin panel with diagonal vents -->
+              <rect x="246" y="616" width="208" height="86" rx="20" fill="#131316" stroke="rgba(255,255,255,0.05)"
+                stroke-width="1" />
+              <g clip-path="url(#boilLouversClip)" stroke="#08080a" stroke-width="8" stroke-linecap="round">
+                <line x1="234" y1="712" x2="306" y2="606" />
+                <line x1="258" y1="712" x2="330" y2="606" />
+                <line x1="282" y1="712" x2="354" y2="606" />
+                <line x1="306" y1="712" x2="378" y2="606" />
+                <line x1="330" y1="712" x2="402" y2="606" />
+                <line x1="354" y1="712" x2="426" y2="606" />
+                <line x1="378" y1="712" x2="450" y2="606" />
+                <line x1="402" y1="712" x2="474" y2="606" />
+                <line x1="426" y1="712" x2="498" y2="606" />
+              </g>
+            </g>
+
+            <!-- Upper Screen Housing Module -->
+            <g id="boilUpperHousing" filter="url(#boilSoftShadow)">
+              <rect x="152" y="18" width="396" height="348" rx="36" fill="url(#boilCaseGrad)" stroke="url(#boilCaseRim)"
+                stroke-width="1.5" />
+              <rect x="152" y="18" width="396" height="348" rx="36" fill="url(#boilPrintLines)" />
+            </g>
+
+            <!-- Four Corner Matte-Grey Hex Bolts -->
+            <use href="#boilHexBolt" x="192" y="48" />
+            <use href="#boilHexBolt" x="508" y="48" />
+            <use href="#boilHexBolt" x="192" y="340" />
+            <use href="#boilHexBolt" x="508" y="340" />
+
+            <!-- Iconic Golden-Amber "BOIL" Pixel Nameplate -->
+            <g filter="url(#boilPlaqueShadow)">
+              <rect x="258" y="23" width="184" height="46" rx="7" fill="url(#boilPlaqueGrad)"
+                stroke="rgba(255,232,162,0.45)" stroke-width="1" />
+              <!-- Exact 6-row pixel bitmap "B O I L" centered inside plaque (17*7.2=122.4w, 6*6=36h) -->
+              <g fill="#12100d" transform="translate(288.8, 28) scale(7.2, 6)">
+                <!-- B (cols 0..3) -->
+                <rect x="0" y="0" width="3" height="1" />
+                <rect x="0" y="1" width="1" height="4" />
+                <rect x="3" y="1" width="1" height="1" />
+                <rect x="1" y="2" width="2" height="1" />
+                <rect x="3" y="3" width="1" height="2" />
+                <rect x="0" y="5" width="3" height="1" />
+                <!-- O (cols 5..8) -->
+                <rect x="6" y="0" width="2" height="1" />
+                <rect x="5" y="1" width="1" height="4" />
+                <rect x="8" y="1" width="1" height="4" />
+                <rect x="6" y="5" width="2" height="1" />
+                <!-- I (cols 10..12) -->
+                <rect x="10" y="0" width="3" height="1" />
+                <rect x="11" y="1" width="1" height="4" />
+                <rect x="10" y="5" width="3" height="1" />
+                <!-- L (cols 14..16) -->
+                <rect x="14" y="0" width="1" height="5" />
+                <rect x="14" y="5" width="3" height="1" />
+              </g>
+            </g>
+          </svg>
+
+          <!-- Recessed 2" 320x240 Capacitive LCD Touch Display — exact match to SVG (198, 82, 304, 228) -->
+          <div class="boil-screen-well" id="boilScreenWell">
+            <div class="boil-screen-bezel">
+              <canvas id="boilCanvas" class="boil-canvas" width="320" height="240"
+                aria-label="BOIL 320 by 240 capacitive LCD touch screen"></canvas>
+              <div class="boil-screen-sheen" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- Debossed M5Stack Capacitive Bezel Markings below LCD (Up / MENU / Down) -->
+          <div class="boil-bezel-keys" role="group" aria-label="BOIL capacitive menu bezel keys">
+            <button type="button" class="boil-bezel-key" id="boilBtnUp" aria-label="Menu Up">
+              <svg viewBox="0 0 11 15" aria-hidden="true">
+                <rect x="4" y="0" width="3" height="3" />
+                <rect x="2" y="3" width="2" height="3" />
+                <rect x="4" y="3" width="3" height="12" />
+                <rect x="7" y="3" width="2" height="3" />
+                <rect x="0" y="6" width="2" height="2" />
+                <rect x="9" y="6" width="2" height="2" />
+              </svg>
+            </button>
+            <button type="button" class="boil-bezel-key boil-bezel-menu" id="boilBtnMenu"
+              aria-label="Open or Close Menu">
+              <span>MENU</span>
+            </button>
+            <button type="button" class="boil-bezel-key" id="boilBtnDown" aria-label="Menu Down">
+              <svg viewBox="0 0 11 15" aria-hidden="true">
+                <rect x="4" y="0" width="3" height="12" />
+                <rect x="0" y="7" width="2" height="2" />
+                <rect x="9" y="7" width="2" height="2" />
+                <rect x="2" y="9" width="2" height="3" />
+                <rect x="7" y="9" width="2" height="3" />
+                <rect x="4" y="12" width="3" height="3" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Iconic Large Circular Golden-Amber Blue-Switch Main Button — SVG (cx=350, cy=506, r=132) -->
+          <div class="boil-button-well">
+            <button type="button" id="boilButton" class="boil-keycap"
+              aria-label="BOIL main button — click to boil water or buy selected upgrade">
+              <span class="boil-keycap-surface" aria-hidden="true">
+                <svg class="boil-keycap-grain" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true">
+                  <defs>
+                    <filter id="boilCapMatte" x="0%" y="0%" width="100%" height="100%">
+                      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="17" result="noise" />
+                      <feColorMatrix type="saturate" values="0" in="noise" result="gray" />
+                      <feComponentTransfer in="gray">
+                        <feFuncA type="linear" slope="0.14" />
+                      </feComponentTransfer>
+                    </filter>
+                    <clipPath id="boilCapCircle">
+                      <circle cx="100" cy="100" r="99" />
+                    </clipPath>
+                  </defs>
+                  <g clip-path="url(#boilCapCircle)">
+                    <rect width="200" height="200" filter="url(#boilCapMatte)" opacity="0.55" />
+                  </g>
+                </svg>
+                <span class="boil-keycap-inner-ring"></span>
+              </span>
+              <span class="boil-keycap-rim" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <p class="playable-cue playable-footnote"><span class="playable-clause">I wrote the original by hand for
+          Arduino,</span> <span class="playable-clause">but with the magic of AI,</span><br class="playable-break">
+        <span class="playable-clause">now you can play in browser</span></p>
+
+      <div class="boil-controls" role="group" aria-label="BOIL device controls">
+        <button type="button" class="boil-pill" id="boilSoundToggle" aria-pressed="true">
+          <span class="boil-pill-dot" aria-hidden="true"></span>
+          <span id="boilSoundLabel">Sound: On</span>
+        </button>
+        <button type="button" class="boil-pill boil-pill-reset" id="boilResetBtn" data-confirm="0">
+          <span id="boilResetLabel">Reset Save</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="ms-pagination" aria-label="Project navigation">
+    <a class="ms-nav-link" href="../gloomlings/index.html">
+      <svg class="ms-nav-caret" viewBox="0 0 9 16" aria-hidden="true">
+        <polyline fill="none" stroke="currentColor" stroke-width="1.25" stroke-miterlimit="10"
+          points="7.3,14.7 2.5,8 7.3,1.2"></polyline>
+      </svg>
+      <span>Gloomlings</span>
+    </a>
+    <a class="ms-nav-link" href="../tilt-brush/index.html">
+      <span>Tilt Brush</span>
+      <svg class="ms-nav-caret" viewBox="0 0 9 16" aria-hidden="true">
+        <polyline fill="none" stroke="currentColor" stroke-width="1.25" stroke-miterlimit="10"
+          points="1.6,1.2 6.5,7.9 1.6,14.7"></polyline>
+      </svg>
+    </a>
+  </nav>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lbClose">Close ✕</button>
+    <img id="lbImg" alt="">
+  </div>
+
+  <script src="../../site_data.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      var email = window.SITE_DATA.profile.email;
+      document.querySelectorAll("[data-email]").forEach(function (el) { el.textContent = email; });
+
+      function wireCopy(id) {
+        var btn = document.getElementById(id);
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          window.copyEmail(email, function () {
+            btn.classList.remove("stamped");
+            void btn.offsetWidth;
+            btn.classList.add("stamped");
+            setTimeout(function () { btn.classList.remove("stamped"); }, 1200);
+          });
+        });
+      }
+      wireCopy("emailTop");
+
+      var acc = document.getElementById("shippingAcc");
+      var accBtn = document.getElementById("shippingBtn");
+      var accPanel = document.getElementById("shippingPanel");
+      accBtn.addEventListener("click", function () {
+        var open = acc.classList.toggle("open");
+        accBtn.setAttribute("aria-expanded", String(open));
+        accPanel.setAttribute("aria-hidden", String(!open));
+      });
+
+      var slot = document.getElementById("boilVideoSlot");
+      var vid = slot.querySelector("video");
+      var srcEl = vid.querySelector("source");
+      function showFallback() {
+        if (slot.dataset.fallback) return;
+        slot.dataset.fallback = "1";
+        slot.innerHTML =
+          '<div class="video-fallback">' +
+          '<img src="../../assets/boil_product_03.png" alt="">' +
+          '<span>Drop <code>assets/video/boil.mp4</code> here</span>' +
+          '</div>';
+      }
+      srcEl.addEventListener("error", showFallback);
+      vid.addEventListener("error", showFallback);
+
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lbImg");
+      document.addEventListener("click", function (e) {
+        var trigger = e.target.closest("[data-lightbox-src]");
+        if (trigger) {
+          lbImg.src = trigger.getAttribute("data-lightbox-src");
+          lb.classList.add("open");
+          return;
+        }
+        if (e.target === lb || e.target.id === "lbClose") {
+          lb.classList.remove("open");
+          lbImg.removeAttribute("src");
+        }
+      });
+      window.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && lb.classList.contains("open")) {
+          lb.classList.remove("open");
+          lbImg.removeAttribute("src");
+        }
+      });
+
+      var grainCanvas = document.getElementById("endingGrain");
+      var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (grainCanvas && !reduceMotion && grainCanvas.getContext) {
+        var gCtx = grainCanvas.getContext("2d");
+        var gw = 240;
+        var gh = 180;
+        grainCanvas.width = gw;
+        grainCanvas.height = gh;
+        var gImg = gCtx.createImageData(gw, gh);
+        var gData = gImg.data;
+        var gTimer = null;
+
+        function drawGrain() {
+          for (var i = 0; i < gData.length; i += 4) {
+            var v = (Math.random() * 255) | 0;
+            gData[i] = v;
+            gData[i + 1] = v;
+            gData[i + 2] = v;
+            gData[i + 3] = 255;
+          }
+          gCtx.putImageData(gImg, 0, 0);
+        }
+
+        function startGrain() {
+          if (gTimer !== null) return;
+          drawGrain();
+          gTimer = setInterval(drawGrain, 85);
+        }
+
+        function stopGrain() {
+          if (gTimer === null) return;
+          clearInterval(gTimer);
+          gTimer = null;
+        }
+
+        if ("IntersectionObserver" in window) {
+          var obs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) startGrain();
+              else stopGrain();
+            });
+          });
+          obs.observe(grainCanvas);
+        } else {
+          startGrain();
+        }
+      }
+    })();
+  </script>
+  <script src="game/assets.js"></script>
+  <script src="game/font.js"></script>
+  <script src="game/renderer.js"></script>
+  <script src="game/engine.js"></script>
+  <script src="game/device.js"></script>
+</body>
+
+</html>

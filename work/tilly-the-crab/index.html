@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tilly the Crab — Maker's Build Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="story/notebook_deck.css" />
+</head>
+<body>
+  <nav class="site-back-bar" aria-label="Back to portfolio">
+    <a class="site-back-link" href="../../index.html">← www.phack.work</a>
+  </nav>
+  <div id="app" class="notebook-app"></div>
+
+  <nav class="work-pagination" id="workPagination" aria-label="Project navigation">
+    <a class="page-nav-link" href="../rumble-box/index.html">‹ Rumble Box</a>
+    <a class="page-nav-link" href="../maui/index.html">Maui Simulator ›</a>
+  </nav>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Enlarged image preview">
+    <div class="lb-shell">
+      <div class="lb-media-wrap">
+        <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">‹</button>
+        <div class="lb-viewport" id="lb-viewport">
+          <img id="lb-img" src="" alt="" />
+        </div>
+        <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next image">›</button>
+      </div>
+      <div class="lb-footer">
+        <div class="lb-meta">
+          <span class="lb-tag" id="lb-tag"></span>
+          <p class="lb-caption" id="lb-caption"></p>
+        </div>
+        <div class="lb-actions">
+          <span class="lb-counter" id="lb-counter"></span>
+          <button type="button" class="lb-zoom" id="lb-zoom" aria-pressed="false" title="Toggle zoom (Z)">Zoom +</button>
+          <button type="button" class="lb-close" id="lb-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="../../site_data.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      var data = window.SITE_DATA;
+      var pag = document.getElementById("workPagination");
+      if (!data || !Array.isArray(data.projects) || !pag) return;
+      var idx = data.projects.findIndex(function (p) { return p.slug === "tilly-the-crab"; });
+      if (idx < 0) return;
+      var prev = idx > 0 ? data.projects[idx - 1] : null;
+      var next = idx < data.projects.length - 1 ? data.projects[idx + 1] : null;
+      function esc(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/"/g, "&quot;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+      pag.innerHTML =
+        (prev ? '<a class="page-nav-link" href="../' + esc(prev.slug) + '/index.html">‹ ' + esc(prev.title) + '</a>' : '<span class="page-nav-spacer"></span>') +
+        (next ? '<a class="page-nav-link" href="../' + esc(next.slug) + '/index.html">' + esc(next.title) + ' ›</a>' : '<span class="page-nav-spacer"></span>');
+    })();
+  </script>
+  <script src="story/data.js" defer></script>
+  <script src="story/notebook_deck.js" defer></script>
+</body>
+</html>
